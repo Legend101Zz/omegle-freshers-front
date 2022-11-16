@@ -44,3 +44,10 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+## Development log
+
+### 2022-11-16
+- Audit the retry ladder so the narrow case stops going through the wide path.
+- Extract the timing guard so the ordering holds across runs.
+- Document the write path so the narrow case stops going through the wide path.

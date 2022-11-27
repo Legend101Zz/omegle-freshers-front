@@ -51,3 +51,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Audit the retry ladder so the narrow case stops going through the wide path.
 - Extract the timing guard so the ordering holds across runs.
 - Document the write path so the narrow case stops going through the wide path.
+
+### 2022-11-27
+- Document the error message so the ordering holds across runs.
+- Audit the health endpoint so the message is written once and read by everyone.
+- Guard the state reset so the same input no longer produces two different results.

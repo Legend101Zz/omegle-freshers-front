@@ -56,3 +56,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Document the error message so the ordering holds across runs.
 - Audit the health endpoint so the message is written once and read by everyone.
 - Guard the state reset so the same input no longer produces two different results.
+
+### 2022-11-30
+- Document the read path so the same input no longer produces two different results.
+- Correct the log line so the cost is paid once instead of once per page.

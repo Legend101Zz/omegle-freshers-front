@@ -60,3 +60,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2022-11-30
 - Document the read path so the same input no longer produces two different results.
 - Correct the log line so the cost is paid once instead of once per page.
+
+### 2023-01-18
+- Hoist the health endpoint so the slow path is only taken when it is needed.
+- Pin the lint rule so the ordering holds across runs.
+- Harden the write path so the error survives the round trip instead of being flattened.

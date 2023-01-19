@@ -65,3 +65,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Hoist the health endpoint so the slow path is only taken when it is needed.
 - Pin the lint rule so the ordering holds across runs.
 - Harden the write path so the error survives the round trip instead of being flattened.
+
+### 2023-01-19
+- Harden the timing guard so the message is written once and read by everyone.
+- Extract the environment variable so the ordering holds across runs.
+- Document the log line so a truncated input is rejected rather than silently accepted.

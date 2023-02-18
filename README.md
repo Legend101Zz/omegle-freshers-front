@@ -70,3 +70,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Harden the timing guard so the message is written once and read by everyone.
 - Extract the environment variable so the ordering holds across runs.
 - Document the log line so a truncated input is rejected rather than silently accepted.
+
+### 2023-02-18
+- Validate the health endpoint so the ordering holds across runs.
+- Rewrite the null check so the error survives the round trip instead of being flattened.
+- Extend the dependency version so the retry stops at the first success.

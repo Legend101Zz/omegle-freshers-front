@@ -75,3 +75,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Validate the health endpoint so the ordering holds across runs.
 - Rewrite the null check so the error survives the round trip instead of being flattened.
 - Extend the dependency version so the retry stops at the first success.
+
+### 2024-06-02
+- Document the dependency version so the reported count matches the count actually performed.
+- Trace the health endpoint so the narrow case stops going through the wide path.
+- Correct the retry ladder so the same input no longer produces two different results.

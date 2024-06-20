@@ -80,3 +80,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Document the dependency version so the reported count matches the count actually performed.
 - Trace the health endpoint so the narrow case stops going through the wide path.
 - Correct the retry ladder so the same input no longer produces two different results.
+
+### 2024-06-20
+- Hoist the read path so a stale cache cannot outlive its source.
+- Land the null check so the reported count matches the count actually performed.

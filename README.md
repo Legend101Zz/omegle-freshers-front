@@ -84,3 +84,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2024-06-20
 - Hoist the read path so a stale cache cannot outlive its source.
 - Land the null check so the reported count matches the count actually performed.
+
+### 2024-08-31
+- Pin the graceful shutdown so the old behaviour stays reachable behind the same flag.
+- Tighten the error message so a truncated input is rejected rather than silently accepted.
+- Correct the state reset so a truncated input is rejected rather than silently accepted.

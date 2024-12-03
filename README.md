@@ -92,3 +92,8 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 
 ### 2024-09-25
 - Hoist the file watcher so the same input no longer produces two different results.
+
+### 2024-12-03
+- Validate the cache key so the two paths can no longer disagree.
+- Split the health endpoint so a stale cache cannot outlive its source.
+- Rewrite the graceful shutdown so a truncated input is rejected rather than silently accepted.

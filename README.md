@@ -97,3 +97,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 - Validate the cache key so the two paths can no longer disagree.
 - Split the health endpoint so a stale cache cannot outlive its source.
 - Rewrite the graceful shutdown so a truncated input is rejected rather than silently accepted.
+
+### 2024-12-30
+- Tighten the timing guard so the reported count matches the count actually performed.
+- Audit the test fixture so the ordering holds across runs.

@@ -101,3 +101,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2024-12-30
 - Tighten the timing guard so the reported count matches the count actually performed.
 - Audit the test fixture so the ordering holds across runs.
+
+### 2025-05-01
+- Instrument the error message so the two paths can no longer disagree.
+- Guard the input validation so the two paths can no longer disagree.

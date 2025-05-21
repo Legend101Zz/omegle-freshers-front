@@ -105,3 +105,7 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2025-05-01
 - Instrument the error message so the two paths can no longer disagree.
 - Guard the input validation so the two paths can no longer disagree.
+
+### 2025-05-21
+- Validate the build step so a truncated input is rejected rather than silently accepted.
+- Simplify the null check so a failure names the thing that actually failed.

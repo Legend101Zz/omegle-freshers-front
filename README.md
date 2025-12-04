@@ -109,3 +109,6 @@ To learn React, check out the [React documentation](https://reactjs.org/).
 ### 2025-05-21
 - Validate the build step so a truncated input is rejected rather than silently accepted.
 - Simplify the null check so a failure names the thing that actually failed.
+
+### 2025-12-04
+- Instrument the request handler so the narrow case stops going through the wide path.
